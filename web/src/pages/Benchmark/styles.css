@@ -1,0 +1,71 @@
+.bench-page { padding: 20px 24px 40px; }
+.bench-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 14px; }
+.bench-header-left { display: flex; flex-direction: column; gap: 6px; }
+.bench-title { font-size: 20px; font-weight: 600; }
+.bench-sub { font-size: 13px; }
+.bench-back-link { color: #1677ff; text-decoration: none; }
+.bench-header-right { display: flex; gap: 12px; align-items: center; }
+
+.bench-warn { background: #fff1f0; border: 1px solid #ffa39e; color: #a8071a; padding: 8px 12px; border-radius: 6px; margin-bottom: 10px; font-size: 13px; }
+.bench-hint { background: #fffbe6; border-color: #ffe58f; color: #874d00; }
+.bench-card { background: #fff; border: 1px solid #eee; border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; }
+.bench-card-title { font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+
+.bench-case-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.bench-case { display: flex; align-items: center; gap: 6px; border: 1px solid #ddd; border-radius: 8px; padding: 6px 10px; cursor: pointer; background: #fafafa; }
+.bench-case.checked { border-color: #1677ff; background: #e6f4ff; }
+.bench-case-name { font-weight: 600; }
+.bench-case-sub { color: #888; font-size: 12px; }
+
+.bench-op-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.bench-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+.bench-field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #555; }
+.bench-field-wide input { width: 220px; }
+.bench-field input { width: 110px; padding: 5px 8px; border: 1px solid #ccc; border-radius: 6px; }
+
+.bench-error { color: #a8071a; margin-top: 8px; }
+.bench-progress { margin-top: 12px; }
+.bench-progress-text { font-size: 13px; margin-bottom: 6px; color: #333; }
+.bench-bar { height: 8px; background: #eee; border-radius: 4px; overflow: hidden; }
+.bench-bar-inner { height: 100%; background: #1677ff; transition: width .3s; }
+
+.bench-meta { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: #333; margin-bottom: 10px; }
+.bench-meta .green { color: #389e0d; }
+.bench-meta .red { color: #cf1322; }
+.bench-actions { display: flex; gap: 8px; }
+
+.bench-charts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.bench-chart { width: 100%; height: 430px; }
+.bench-space-note { font-size: 12px; color: #888; margin-bottom: 4px; }
+.bench-table { width: 100%; font-size: 12px; }
+.bench-table-wrap { overflow-x: auto; }
+.bench-table th, .bench-table td { padding: 5px 8px; white-space: nowrap; }
+.bench-note-cell { white-space: normal; min-width: 260px; max-width: 460px; color: #666; }
+.bench-empty { color: #999; padding: 30px 0; text-align: center; }
+.bench-cell { vertical-align: top; }
+.bench-cell-line { white-space: nowrap; line-height: 1.5; }
+.bench-star { color: #1677ff; cursor: help; margin-left: 4px; font-weight: 700; }
+.bench-muted { color: #bbb; }
+.bench-reject { font-size: 12px; color: #888; }
+.bench-table-note { margin-top: 8px; font-size: 12px; color: #888; }
+.bench-table th, .bench-table td { white-space: normal; }
+.bench-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.bench-chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #ddd; border-radius: 14px; padding: 4px 10px; cursor: pointer; background: #fff; font-size: 12px; }
+.bench-chip.active { border-color: #1677ff; background: #e6f4ff; }
+.bench-chip-x { border: none; background: transparent; color: #999; cursor: pointer; font-size: 14px; line-height: 1; padding: 0 2px; }
+.bench-chip-x:hover { color: #cf1322; }
+.bench-fluctuation { font-size: 12px; color: #b8860b; }
+.bench-modal-mask { position: fixed; inset: 0; background: rgba(0,0,0,.35); display: flex; align-items: center; justify-content: center; z-index: 50; }
+.bench-modal { background: #fff; border-radius: 10px; padding: 20px 22px; max-width: 480px; width: 90%; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
+.bench-modal-title { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+.bench-modal-desc { font-size: 13px; color: #555; margin-bottom: 14px; line-height: 1.6; }
+
+@media (max-width: 1100px) {
+  .bench-charts { grid-template-columns: 1fr; }
+}
+
+.bench-group-head { min-width: 60px; font-size: 12px; color: #888; font-weight: 600; }
+.bench-group-col { font-size: 12px; color: #888; background: #fafafa; text-align: center; }
+.bench-group-head { width: 92px; }
+.bench-left-group { font-size: 11px; color: #888; white-space: nowrap; }
+.bench-part-line td { border-bottom: 2px solid #7a8699; }

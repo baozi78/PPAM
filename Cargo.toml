@@ -1,0 +1,52 @@
+[package]
+name = "web-crypto"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = { version = "0.8.7",features = ["macros"] }
+tokio = { version = "1.48.0" ,features = ["macros","rt-multi-thread","net","sync"]}
+config = { version = "0.15.19", features = ["yaml"]}
+serde = { version = "1.0.228", features = ["derive","serde_derive"]}
+
+anyhow = "1.0.100"
+tower-http = { version = "0.6.8" ,features = ["timeout","cors","normalize-path", "fs"]}
+bytesize = "2.3.1"
+serde_json = { version = "1.0.145" }
+bcrypt = "0.17.1"
+sysinfo = "0.33.1"
+# BS1 盲 Schnorr（真实 P-256）
+p256 = { version = "0.13", features = ["ecdsa", "arithmetic", "std", "expose-field"] }
+elliptic-curve = { version = "0.13", features = ["arithmetic", "hazmat"] }
+rand_core = { version = "0.6", features = ["std"] }
+subtle = { version = "2.5", default-features = false }
+# BBS+ signatures
+bbs_plus = { version = "0.25" }
+thiserror = "2.0.17"
+# Arkworks ecosystem for BBS
+ark-bls12-381 = { version = "0.4.0" }
+# ark-std = "0.4"
+
+# Random number generation
+rand = "0.8.5"
+
+# Cryptographic utilities
+sha2 = "0.10.9"
+# hex = "0.4"
+
+ark-ec = "0.4.2"
+ark-ff = "0.4.2"
+ark-serialize = "0.4.2"
+uuid = { version = "1.19.0", features = ["v4","serde"] }
+
+num-bigint = { version = "0.4", features = ["rand","serde"] }
+num-traits = "0.2"
+num-integer = "0.1"
+
+# 本地化（原 git: https://github.com/baozi78/cl-signature-rust）
+cl-signature-rust = { path = "cl-signature-rust" }
+hmac-sha256 = { version = "1.1.12", features = ["traits010"] }
+hmac-sha512 = { version = "1.1.7", features = ["traits010", "sha384"] }
+derive-new = "0.7.0"
+derive_more = { version = "2.1.0", features = ["as_ref","deref","from","into"] }
+rsa = { version = "0.8.2" , features = ["expose-internals","serde"]}

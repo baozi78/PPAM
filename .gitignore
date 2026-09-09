@@ -1,0 +1,51 @@
+# ============================================================
+#  Web Crypto - Git 忽略规则
+#  原则：源码、配置、启动脚本入库；构建产物/依赖/本地环境不入库
+# ============================================================
+
+# ---------- Rust 构建产物 ----------
+target/
+**/*.rs.bk
+*.pdb
+.cargo-ok
+
+# ---------- 前端依赖与产物 ----------
+node_modules/
+web/build/
+web/dist/
+web/.eslintcache
+web/coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- IDE / 编辑器 ----------
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# ---------- 操作系统 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 日志与运行时残留 ----------
+*.log
+*.pid
+*.log.pid
+backend.log
+web/frontend.log
+
+# ---------- 测试 / 基准残留 ----------
+tools/
+data.e2e.bak*
+bench_example_result*.json
+
+# ---------- 本地环境配置 ----------
+# .env 保留默认演示值入库，勿写入真实口令；本地覆盖请用 .env.local
+.env.local
+.env.*.local

@@ -1,0 +1,41 @@
+[package]
+name = "cl-signature-rust"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "generate_params"
+path = "src/generate_params.rs"
+
+[[bin]]
+name = "simple_bench"
+path = "benches/simple_bench.rs"
+
+[[bin]]
+name = "detailed_range_bench"
+path = "benches/detailed_range_bench.rs"
+
+[[bin]]
+name = "quick_setup_test"
+path = "benches/quick_setup_test.rs"
+
+[[bin]]
+name = "bulletproof_range_bench"
+path = "benches/bulletproof_range_bench.rs"
+
+[dependencies]
+num-bigint = { version = "0.4", features = ["rand"] }
+num-traits = "0.2"
+rand = "0.8"
+sha2 = "0.10"
+once_cell = "1.19"
+bulletproofs = "4.0.0"
+curve25519-dalek-ng = "4.1.1"
+merlin = "3.0.0"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "cl_benchmark"
+harness = false
